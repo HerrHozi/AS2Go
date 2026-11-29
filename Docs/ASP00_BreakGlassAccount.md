@@ -1,4 +1,4 @@
-# ASP00 Break-Glass Account
+# ASP00 | Break-Glass Account
 
 Use **BGA** in the public `Initialize-AS2GoLab` setup menu to select the lab's break-glass account. The menu calls the internal `Set-BreakGlassAccount` function; users start the workflow through the public menu.
 

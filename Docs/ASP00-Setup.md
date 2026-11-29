@@ -1,4 +1,4 @@
-# ASP00 | Installation and Setup Guide
+# Installation and Setup [ASP00] | Initialize-AS2GoLab
 
 This is the parent document for AS2Go installation, lab preparation, and launch. Complete the shared setup guidance here once, then use the linked page for the specific setup action or assessment phase.
 

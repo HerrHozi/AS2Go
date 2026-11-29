@@ -1,4 +1,4 @@
-# ASP00 Demo Accounts
+# ASP00 | Demo Accounts
 
 Use **Demo Users** in the public `Initialize-AS2GoLab` menu to create synthetic users from the bundled `AS2Go-DemoUsers.csv` file. The menu calls the private `Invoke-DemoAccounts` workflow; users do not start that private function directly.
 

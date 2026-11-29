@@ -7,11 +7,15 @@
 @{
     PrivateData       = @{
         PSData = @{
-            LastUpdate   = '2026-11-28'
+            LastUpdate   = '2026-11-29'
             Tags         = @('ActiveDirectory', 'ADCS', 'Killchain', 'RedTeam', 'Offense', 'AttackSimulation', 'AdversaryEmulation', 'PurpleTeam', 'BlueTeam', 'DefensiveSecurity')
             ProjectUri   = 'https://github.com/HerrHozi/AS2Go'
             LicenseUri   = 'https://github.com/HerrHozi/AS2Go/blob/main/LICENSE'
             ReleaseNotes = '
+2026.11.29.702
+        - Standardizes documentation filenames, phase headers, and menu-option headings across ASP00-ASP12.
+        - Revises selected descriptions for clarity and consistency while preserving the training and awareness focus.
+
 2026.11.25.1166
         - Forges Golden Tickets that a hardened, modern Domain Controller accepts (Rubeus `golden` with PAC_REQUESTOR), validates them against the KDC before injection, and makes KDC rejection of older-style tickets observable for defender discussions.
         - Adds a configurable Golden Ticket lifetime (7-day default; custom 8-365 days).
@@ -52,7 +56,7 @@ v2026.5.7.1034
     
 
     RootModule        = 'AS2Go.psm1'
-    ModuleVersion     = '2026.11.28.919'
+    ModuleVersion     = '2026.11.29.702'
     GUID              = '74b1e089-b087-4e17-8ce5-311823d72bf5'
 
     Author            = 'Holger Zimmermann | as2go@mrhozi.com'

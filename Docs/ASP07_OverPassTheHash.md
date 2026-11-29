@@ -1,4 +1,4 @@
-# ASP07 Overpass-the-Hash Guide | Invoke-OverPassTheHashAttack
+# ASP07 | Overpass-the-Hash
 
 *Kill-chain Phase 07, privilege escalation — turn a captured NTLM hash into a valid Kerberos TGT, using either the classic Mimikatz path (new command window) or the Rubeus path (in-session injection). The hash is the credential; the plaintext password is never needed.*
 

@@ -1,6 +1,6 @@
-# ASP11 Data Exfiltration Guide | Invoke-ASPhase11ExfiltrateSensitiveData
+# Data Exfiltration [ASP11] | Invoke-ASPhase11ExfiltrateSensitiveData
 
-*Kill-chain Phase 11, data exfiltration — copy staged backup files from the network share to a local folder over SMB, and understand why unmonitored share reads are the quiet moment where the stolen data actually moves.*
+*Kill-chain Phase 11, data exfiltration — copy staged backup files from the network share to a local folder over SMB, and see how data can move between these locations and which events defenders can monitor.*
 
 ![ASP11 Data Exfiltration phase](../Assets/Images/ASP11.png)
 
@@ -87,6 +87,6 @@ The workflow itself requires no manual commands — run `Invoke-ASPhase11Exfiltr
 ## 7. Related
 
 - Phase diagram: [ASP11.html](../Phases/ASP11.html)
-- The preceding staging step: [ASP10 Sensitive-Data-Access.md](ASP10_Sensitive-Data-Access.md)
+- The preceding staging step: [ASP10 Sensitive-Data-Access.md](ASP10-Sensitive-Data-Access.md)
 - Share setup: [ASP00_BackupShare.md](ASP00_BackupShare.md)
 - MITRE ATT&CK: Exfiltration Over SMB [T1039](https://attack.mitre.org/techniques/T1039/), Data Staged [T1074](https://attack.mitre.org/techniques/T1074/)

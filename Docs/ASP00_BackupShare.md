@@ -1,4 +1,4 @@
-# ASP00 Backup Share Setup
+# ASP00 | Backup Share Setup
 
 Use the **Share** option in the public `Initialize-AS2GoLab` setup menu to prepare the `AD-Backup` SMB share on a domain controller for an authorized AS2Go lab. The menu calls the private `Invoke-BackUpShare` workflow, which calls the private `New-BackUpShare` helper; users start the public setup command and select the menu option.
 

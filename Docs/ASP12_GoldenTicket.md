@@ -1,4 +1,4 @@
-# ASP12 Golden Ticket Guide | Invoke-GoldenTicketAttack
+# ASP12 | Golden Ticket
 
 
 *Domain Persistence (Phase 12) — forge, validate, and inject a Golden Ticket with Rubeus, and understand why hardened Domain Controllers reject older Mimikatz-forged tickets.*

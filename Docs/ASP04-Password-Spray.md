@@ -1,4 +1,4 @@
-# ASP04 Password Spray Guide | Invoke-ASPhase04BruteForceAttack
+# Password Spray [ASP04] | Invoke-ASPhase04BruteForceAttack
 
 *Kill-chain Phase 04, password spraying — test one lab password against every enabled account in a chosen scope and see how far a single weak password plus password-equals-username gets an attacker before the lockout policy stops the run.*
 
@@ -27,7 +27,7 @@ Start `Start-AS2GoDemo` and select **Brute Force or Password Spray**, then choos
 
 ---
 
-## 2. Why password spraying is the quiet first door
+## 2. What password spraying can reveal
 
 - **One password, many accounts**: brute-force one account and the lockout policy wins; spray many accounts and the policy is silent. The workflow's derived headline — *a maximum of `threshold − 1` password attempts per account* — is the calculation every real attacker runs first. Spraying "Winter2026!" across 10,000 enabled users usually finds accounts before a low lockout threshold fires anywhere.
 - **Password-equals-username**: the optional fallback is the cheapest credential attack that exists. It costs no password knowledge and regularly succeeds where organizations skip named-account password policies. In the lab it demonstrates why *"the password is the username"* deserves its own detection rule.

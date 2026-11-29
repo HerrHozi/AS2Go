@@ -1,4 +1,4 @@
-# ASP00 | Start the AS2Go Demo
+# Start the AS2Go Demo [ASP00] | Start-AS2GoDemo
 
 `Start-AS2GoDemo` starts the interactive AS2Go workflow under the currently signed-in account. Choose a starting point in the attack chain; the workflow runs that phase and the subsequent phases through Phase 12, Domain Persistence.
 
@@ -49,11 +49,11 @@ For additional supported options, see the [`Start-AS2GoDemo` switch reference](A
 ## Related documentation
 
 - [ASP00 Installation and Setup](ASP00-Setup.md)
-- [ASP04 Password Spray](ASP04_Password-Spray.md)
-- [ASP05 Initial Access](ASP05_Initial-Access.md)
-- [ASP06 Reconnaissance](ASP06_Reconnaissance.md)
+- [ASP04 Password Spray](ASP04-Password-Spray.md)
+- [ASP05 Initial Access](ASP05-Initial-Access.md)
+- [ASP06 Reconnaissance](ASP06-Reconnaissance.md)
 - [ASP07 Privilege Escalation](ASP07-PrivilegeEscalation.md)
-- [ASP09 Privileged Reconnaissance](ASP09_Reconnaissance-Privileged.md)
-- [ASP10 Sensitive Data Access](ASP10_Sensitive-Data-Access.md)
-- [ASP11 Data Exfiltration](ASP11_Data-Exfiltration.md)
+- [ASP09 Privileged Reconnaissance](ASP09-Reconnaissance-Privileged.md)
+- [ASP10 Sensitive Data Access](ASP10-Sensitive-Data-Access.md)
+- [ASP11 Data Exfiltration](ASP11-Data-Exfiltration.md)
 - [ASP12 Domain Persistence](ASP12-DomainCompromisePersistence.md)

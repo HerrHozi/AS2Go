@@ -1,4 +1,4 @@
-# ASP00 AS2Go Assets
+# ASP00 | AS2Go Assets
 
 Use the **AS2Go Assets** option in the public `Initialize-AS2GoLab` setup menu to create the tiered Active Directory structure for an authorized AS2Go lab. The internal `Initialize-AS2GoAssets` function is called by the menu; users do not start it directly.
 

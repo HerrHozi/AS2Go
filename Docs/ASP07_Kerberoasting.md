@@ -1,4 +1,4 @@
-# ASP07 Kerberoasting Guide | Invoke-KerberoastingAttack
+# ASP07 | Kerberoasting
 
 *Kill-chain Phase 07, privilege escalation — request service tickets for every privileged account with a registered SPN, export the ticket hashes, and hand them to offline cracking with Hashcat. No exploit, no privilege required beyond a normal domain account — only a weak service-account password between the attacker and Domain Admin.*
 
@@ -29,7 +29,7 @@ Reach it from the Phase 07 menu option *Kerberoasting*, or run `Invoke-Kerberoas
 ## 2. Why Kerberoasting is the quiet privilege escalator
 
 - **It needs no exploit and no elevation**: a Kerberoasting request is a *legitimate* KDC operation — any authenticated domain user can request service tickets for any SPN account. The attack lives entirely in a design property: service ticket encryption is keyed with the service account's own password hash, so the ticket can be taken offline.
-- **`adminCount = 1` filters for the jackpot**: rather than roasting every SPN in the directory, the workflow targets accounts that are or were members of protected groups (Domain Admins, Schema Admins, …). One cracked hash from this set usually means Tier-0 access.
+- **`adminCount = 1` filters for the jackpot**: rather than roasting every SPN in the directory, the workflow targets accounts that are or were members of protected groups (Domain Admins, Schema Admins, …). A cracked password for a privileged service account may provide access to Tier 0 resources.
 - **The offline part defeats lockout**: password guessing via Kerberos pre-auth fails cleanly per attempt; password guessing against a *cracked TGS hash* leaves no KDC trail at all. Unlimited attempts, no 4625 events, no lockout — only the cracked result eventually shows up as a suspicious logon.
 - **The security lesson in one line**: the strength of every Tier-0 service account password is the Kerberos domain's real lockout policy — long, random, or group-managed (gMSA) passwords make the roast pointless; `adminCount=1` accounts with human-style passwords make it inevitable.
 
@@ -102,5 +102,5 @@ The workflow itself requires no manual commands — run `Invoke-KerberoastingAtt
 
 - Phase diagram: [ASP07_Kerberosting.html](../Phases/ASP07_Kerberosting.html)
 - Phase 07 menu caller: [Invoke-Phase07PrivilegeEscalation.ps1](../Public/Invoke-Phase07PrivilegeEscalation.ps1)
-- The same exfiltration folder reused for exported hashes: [ASP11 Data Exfiltration guide](ASP11_Data-Exfiltration.md)
+- The same exfiltration folder reused for exported hashes: [ASP11 Data Exfiltration guide](ASP11-Data-Exfiltration.md)
 - MITRE ATT&CK: Kerberoasting [T1558.003](https://attack.mitre.org/techniques/T1558/003/), Steal or Forge Kerberos Tickets [T1558](https://attack.mitre.org/techniques/T1558/)

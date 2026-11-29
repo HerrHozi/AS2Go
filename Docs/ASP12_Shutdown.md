@@ -1,4 +1,4 @@
-# ASP12 Coordinated Reboot Guide | Invoke-Shutdown
+# ASP12 | Coordinated Reboot
 
 *Domain Persistence (Phase 12) — schedule a coordinated reboot or shutdown across all reachable domain controllers simultaneously, and understand why availability is the third pillar an attacker can take away after confidentiality and integrity.*
 

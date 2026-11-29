@@ -1,4 +1,4 @@
-# ASP06 | Reconnaissance
+# Reconnaissance [ASP06] | Invoke-ASPhase06Reconnaissance
 
 ![ASP06 reconnaissance phase](../Assets/Images/ASP06.png)
 
@@ -6,7 +6,7 @@ ASP06 demonstrates what the current compromised domain account can discover and 
 
 Complete the shared preparation in [ASP00 Installation and Setup](ASP00-Setup.md) first. Run this phase in the Windows session signed in as the compromised or scenario account, not the Enterprise Admin session used for setup.
 
-## **Menu option**
+## Menu option
 
 Start `Start-AS2GoDemo` and select **Recon**. The phase can also be started directly with `Invoke-ASPhase06Reconnaissance` (alias: `ASP06`).
 

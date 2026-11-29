@@ -1,4 +1,4 @@
-# ASP07 ADCS ESC1 Guide | Invoke-PrivilegeEscalationViaESC1
+# ASP07 | AD CS ESC1
 
 *Kill-chain Phase 07, privilege escalation — abuse a misconfigured AD CS certificate template to mint a certificate for any account, then convert it into Domain Admin access via Kerberos PKINIT. No credential theft, no hash — the CA issues the attacker an identity.*
 
@@ -27,7 +27,7 @@ Reach it from the Phase 07 menu option *AD CS – ESC1*.
 
 ---
 
-## 2. Why ESC1 is the AD CS crown jewel
+## 2. How ESC1 can enable privilege escalation
 
 - **The CA becomes a credential-issuing oracle**: ESC1 combines two template mistakes — *enrollee supplies the subject* (`ENROLLEE_SUPPLIES_SUBJECT` flag set) and *Client-Authentication EKU* — with too-permissive enroll rights. The result: any user in the enroll group can request a certificate claiming *any* identity, including Domain Admin.
 - **PKINIT turns a certificate into a TGT**: with `Smart Card Logon`-compatible EKUs, the certificate authenticates against Kerberos directly (`Rubeus asktgt /certificate`). No password is ever touched — password resets do **not** kill this access until the certificate is revoked or the template fixed.

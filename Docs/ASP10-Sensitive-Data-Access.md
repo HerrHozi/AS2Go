@@ -1,4 +1,4 @@
-# ASP10 Sensitive Data Access Guide | Invoke-ASPhase10AccessSensitiveData
+# Sensitive Data Access [ASP10] | Invoke-ASPhase10AccessSensitiveData
 
 *Kill-chain Phase 10 — enumerate shares, read a simulated backup database from an unprotected share, and open an application-server console to read a plaintext password file, and understand why password storage and unmonitored shares turn ordinary file access into a compromise.*
 

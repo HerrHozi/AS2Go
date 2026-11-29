@@ -1,4 +1,4 @@
-# ASP00 Remove AS2Go Lab
+# ASP00 | Remove AS2Go Lab
 
 `Remove-AS2GoLab` is the public cleanup function for AS2Go lab objects. `Uninstall-AS2GoDemo` is an alias for the same function; both commands accept the same parameters. Run cleanup directly from an elevated PowerShell session, not through the `Initialize-AS2GoLab` setup menu.
 

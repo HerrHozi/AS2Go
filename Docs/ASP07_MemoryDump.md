@@ -1,4 +1,4 @@
-# ASP07 Memory Dump Guide | Invoke-PriviledgeEscalationViaMemoryAccess
+# ASP07 | Memory Dump
 
 *Kill-chain Phase 07, privilege escalation — read plaintext credentials from WDigest memory after enabling legacy credential storage, and understand why one registry value decides whether every later logon leaves its password in LSASS.*
 

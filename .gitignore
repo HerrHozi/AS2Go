@@ -6,7 +6,8 @@
 /your_data/
 /Corefunctions/
 /Exfiltration/
-/Tests/
+/Tests/*
+/Skills/*
 /Tools/AS2Go-Attack-Compatibility-Reference_MASTER.html
 
 /AS2Go.code-workspace

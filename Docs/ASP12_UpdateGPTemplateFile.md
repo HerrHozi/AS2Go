@@ -1,4 +1,4 @@
-# ASP12 GPO Template Modification Guide | Invoke-GPTManipulation
+# ASP12 | GPO Template Modification
 
 *Domain Persistence (Phase 12) — edit Group Policy Template files directly in SYSVOL so every computer applying the GPO receives the malicious configuration, and understand why SYSVOL must be treated as part of the control plane.*
 

@@ -1,4 +1,4 @@
-# ASP07 | Privilege Escalation
+# Privilege Escalation [ASP07] | Invoke-ASPhase07PrivilegeEscalation
 
 ![ASP07 Privilege Escalation phase](../Assets/Images/ASP07.png)
 
@@ -6,7 +6,7 @@ ASP07 is the entry point for the privilege escalation phase. It presents the ava
 
 Complete the shared preparation in [ASP00 Installation and Setup](ASP00-Setup.md) first. Run the phase in the Windows session signed in as the compromised or scenario account, not the Enterprise Admin session used for setup.
 
-## **Menu option**
+## Menu option
 
 Start `Start-AS2GoDemo` and select **Escalate**. You can also start ASP07 directly with `Invoke-ASPhase07PrivilegeEscalation` (alias: `ASP07`).
 
@@ -56,8 +56,8 @@ Use the prepared, explicitly authorized lab described in [ASP00 Installation and
 ## Related documentation
 
 - [ASP00 Installation and Setup](ASP00-Setup.md)
-- [ASP05 Initial Access](ASP05_Initial-Access.md)
-- [ASP06 Reconnaissance](ASP06_Reconnaissance.md)
-- [ASP09 Privileged Reconnaissance](ASP09_Reconnaissance-Privileged.md)
+- [ASP05 Initial Access](ASP05-Initial-Access.md)
+- [ASP06 Reconnaissance](ASP06-Reconnaissance.md)
+- [ASP09 Privileged Reconnaissance](ASP09-Reconnaissance-Privileged.md)
 - [ASP07 phase overview](../Phases/ASP07.html)
 - [ASP07 attack compatibility reference](../Phases/ASP07_Attack-Compatibility-Reference.html)

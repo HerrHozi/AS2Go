@@ -1,4 +1,4 @@
-# ASP12 Backdoor User Guide | Invoke-BackdoorUserCreation
+# ASP12 | Backdoor User
 
 *Domain Persistence (Phase 12) — create a persistent backdoor account with elevated group memberships across the entire forest, and understand the attribute tricks that make it hard to spot.*
 

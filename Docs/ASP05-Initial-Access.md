@@ -1,4 +1,4 @@
-# ASP05 | Initial Access
+# Initial Access [ASP05] | Invoke-ASPhase05InitialAccess
 
 ![ASP05 initial access phase](../Assets/Images/ASP05.png)
 
@@ -6,7 +6,7 @@ ASP05 reviews the current account's Active Directory information and local secur
 
 Complete the shared preparation in [ASP00 Installation and Setup](ASP00-Setup.md) first. Run ASP05 in the Windows session signed in as the compromised or scenario account, not the Enterprise Admin session used for setup.
 
-## **Menu option**
+## Menu option
 
 Start `Start-AS2GoDemo` and select **Initial Access**. The phase can also be started directly with `Invoke-ASPhase05InitialAccess` (alias: `ASP05`).
 

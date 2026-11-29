@@ -1,4 +1,4 @@
-# ASP12 User Access Disruption Guide | Invoke-UserAccountDisruption
+# ASP12 | User Access Disruption
 
 *Domain Persistence (Phase 12) — disable user accounts and reset their passwords at scale to create operational business impact, and understand why bulk account manipulation is a sabotage attack that defenders must catch in minutes, not hours.*
 
@@ -28,7 +28,7 @@ Every successfully changed account is stamped with a timestamp in `adminDescript
 
 Password reset + disable is not persistence — it is **sabotage with a message**:
 
-- **Business impact**: every disabled account is a support ticket; every reset invalidates Kerberos TGTs, cached credentials, and often stored mobile-device tokens simultaneously. A forest wide run creates helpdesk load that can occupy IT for days — the outage is the attacker's leverage.
+- **Business impact**: disabling accounts or resetting passwords can interrupt user access and increase helpdesk workload. The lab shows how the impact changes with the selected scope.
 - **Ransomware-adjacent playbooks** disable accounts to *slow the response*: blue-team triage cannot log in, service accounts get locked, and the incident bridge loses visibility while the payload runs.
 - **Password reset as lockout**: setting a shared random password on hundreds of accounts means the attacker holds one credential that later unlocks any of them — disruption first, selective re-use for follow-up access afterwards.
 - **The demo's asymmetry**: the attacker's own accounts (backdoor, break-glass) are **excluded** — the disruption only burns accounts the victim needs. That asymmetry *is* the lesson: disruption hurts defenders, not the intruder.

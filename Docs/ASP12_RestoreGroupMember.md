@@ -1,4 +1,4 @@
-# ASP12 Restore Group Memberships Guide | Import-ADPrivilegedGroupDirectMember
+# ASP12 | Restore Group Memberships
 
 *Domain Persistence (Phase 12) — restore the direct members of privileged groups from the JSON backup created before a purge. The recovery counterpart to the Tier-0 lockout: the demo that removes everyone can also put everyone back.*
 

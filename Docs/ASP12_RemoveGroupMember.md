@@ -1,4 +1,4 @@
-# ASP12 Revoke Tier 0 Access Guide | Invoke-GroupManipulation
+# ASP12 | Revoke Tier 0 Access
 
 *Domain Persistence (Phase 12) — remove every direct member from all privileged groups in a selected scope while protecting only the break-glass and backdoor accounts, and understand why administrative lockout is an attack and a hardening measure at once.*
 

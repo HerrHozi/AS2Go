@@ -1,4 +1,4 @@
-# ASP12 File Encryption Guide | Invoke-Encryption
+# ASP12 | File Encryption
 
 *Domain Persistence (Phase 12) — ransomware-style encryption of staged files with ransom-note impact popups on every domain controller, and the full restore path that makes the lab reversible.*
 
@@ -106,7 +106,7 @@ The workflow itself requires no manual commands — run it through the Domain Pe
 ## 7. Related
 
 - Phase diagram: [ASP12_Encryption.html](../Phases/ASP12_Encryption.html)
-- The data this phase encrypts (staged by Phase 11): [ASP11 Data Exfiltration guide](ASP11_Data-Exfiltration.md)
+- The data this phase encrypts (staged by Phase 11): [ASP11 Data Exfiltration guide](ASP11-Data-Exfiltration.md)
 - Ransom-note popup mechanics: [Start-AS2GoDemoPopup.ps1](../Private/ASP12/Start-AS2GoDemoPopup.ps1)
 - Encryption core and restore-by-private-key: [Start-Encryption.ps1](../Private/ASP12/Start-Encryption.ps1)
 - MITRE ATT&CK: Data Encrypted for Impact [T1486](https://attack.mitre.org/techniques/T1486/), Data Destruction [T1485](https://attack.mitre.org/techniques/T1485/)

@@ -1,4 +1,4 @@
-# ASP07 Pass-the-Ticket Guide | Invoke-PassTheTicketAttack
+# ASP07 | Pass-the-Ticket
 
 *Kill-chain Phase 07, privilege escalation — harvest exported Kerberos tickets from a privileged workstation, pick a TGT + service-ticket pair, inject it into the current session, and impersonate the account without its password or hash.*
 
@@ -46,7 +46,7 @@ In `-SafeMode` the ready-check offers only `Skip`. Unattended runs proceed throu
 
 ### 4.1 The Defender toggle is explicit and symmetric
 
-The `PSSession` block disables real-time monitoring *before* Mimikatz runs and re-enables it in a `finally` block — a visible, symmetric toggle rather than a hidden one. In workshops this is the honest moment to discuss why AV on the *admin workstation* is the harvest's main obstacle, and why the toggle itself (Event 5007 security-policy change) is a detection signal.
+The `PSSession` block disables real-time monitoring *before* Mimikatz runs and re-enables it in a `finally` block — a visible, symmetric toggle rather than a hidden one. Use this step to discuss why endpoint protection on the admin workstation can interrupt ticket harvesting, and how the monitoring change can be detected (for example, Event 5007 for a security-policy change).
 
 ### 4.2 The candidate table is analytics, not decoration
 

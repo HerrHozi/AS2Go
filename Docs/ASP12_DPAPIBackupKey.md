@@ -1,4 +1,4 @@
-# ASP12 DPAPI Backup Keys Guide | Invoke-DPAPIBackupKeyExport
+# ASP12 | DPAPI Backup Keys
 
 *Domain Persistence (Phase 12) — export the domain's DPAPI backup keys from a domain controller and understand why a single key export can unlock protected data on every domain-joined endpoint.*
 
@@ -95,6 +95,6 @@ The workflow itself requires no manual commands — run `Invoke-DPAPIBackupKeyEx
 ## 7. Related
 
 - Phase diagram: [ASP12_BackupKey.html](../Phases/ASP12_BackupKey.html)
-- Exfiltration folder staging: [ASP11 Data Exfiltration guide](ASP11_Data-Exfiltration.md)
+- Exfiltration folder staging: [ASP11 Data Exfiltration guide](ASP11-Data-Exfiltration.md)
 - Persistence that survives group cleanup: [ASP12 Backdoor User guide](ASP12_BackDoorUser.md)
 - MITRE ATT&CK: Private Keys [T1552.004](https://attack.mitre.org/techniques/T1552/004/), Credentials from Password Stores [T1555](https://attack.mitre.org/techniques/T1555/)

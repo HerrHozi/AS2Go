@@ -1,4 +1,4 @@
-# ASP07 Pass-the-Ticket (Local Machine) Guide | Invoke-PassTheTicketAttackLocalMachine
+# ASP07 | Pass-the-Ticket (Local Machine)
 
 *Kill-chain Phase 07, privilege escalation — run the complete Pass-the-Ticket chain on the machine running AS2Go: harvest exported tickets with Rubeus triage and dump, replay them into the own session, and make a change in AD with the stolen identity. No staging, no remote workstation, no password — everything happens locally.*
 

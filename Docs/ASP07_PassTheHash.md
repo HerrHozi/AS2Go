@@ -1,4 +1,4 @@
-# ASP07 Pass-the-Hash Guide
+# ASP07 | Pass-the-Hash
 
 *Kill-chain Phase 07, privilege escalation — authenticate to remote systems with a captured NTLM hash directly over NTLM, no Kerberos conversion needed. The hash *is* the password at the NTLM layer — whoever holds it works as the account everywhere NTLM is accepted.*
 

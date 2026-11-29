@@ -1,4 +1,4 @@
-# ASP07 Run-as Different Privileges Guide | Invoke-PrivilegeEscalationViaLocalSystem
+# ASP07 | Run as Different Privileges
 
 *Kill-chain Phase 07, privilege escalation — start an interactive session as Local System, the compromised Help Desk user, or the Domain Admin on the local machine, and understand how attacker tooling impersonates any context once credentials are available. This guide documents the **PowerShell-native replacements** for the previous PsExec-based workflow.*
 
@@ -137,5 +137,5 @@ The workflow itself requires no manual commands — run `Invoke-PrivilegeEscalat
 
 - Phase diagram: [ASP07_PsExec.html](../Phases/ASP07_PsExec.html)
 - Producers of the captured identities this menu runs as: [ASP07 Overpass-the-Hash guide](ASP07_OverPassTheHash.md), [ASP12 Backdoor User guide](../Docs/ASP12_BackDoorUser.md)
-- The remote-console PsExec case (stays on the PsExec tool): [ASP10 Sensitive-Data-Access.md](ASP10_Sensitive-Data-Access.md)
+- The remote-console PsExec case (stays on the PsExec tool): [ASP10 Sensitive-Data-Access.md](ASP10-Sensitive-Data-Access.md)
 - MITRE ATT&CK: Create or Modify System Process — Windows Scheduled Task [T1053.005](https://attack.mitre.org/techniques/T1053/005/), Create Process with Token [T1134](https://attack.mitre.org/techniques/T1134/)

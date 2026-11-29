@@ -20,6 +20,10 @@ The August 2021 through November 2026 figures come from the project timeline and
 
 ### November 2026 · AS2Go PowerShell module
 
+2026.11.29.702
+- Standardizes documentation filenames, phase headers, and menu-option headings across ASP00-ASP12.
+- Revises selected descriptions for clarity and consistency while preserving the training and awareness focus.
+
 2026.11.16.1272 – 2026.11.25.1136
 - Protects sensitive configuration values, including saved password hashes, with Windows DPAPI. Protected values can be decrypted only on the Windows computer that saved them and are omitted from logs.
 - Provides illustrated scenario guides with security lessons and references, so workshop participants can review each scenario before or after the demo. The documentation set now covers every phase, ASP00 to ASP12.

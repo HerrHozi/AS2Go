@@ -1,4 +1,4 @@
-# ASP00 MDI Triggers
+# ASP00 | MDI Triggers
 
 Use **MDI Triggers** in the public `Initialize-AS2GoLab` setup menu only when Microsoft Defender for Identity (MDI) is present in the lab and you want to prepare its related detection scenarios. The menu calls the internal `Invoke-MDITriggers` workflow; users start it through the public setup menu.
 

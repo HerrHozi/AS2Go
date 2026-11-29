@@ -1,4 +1,4 @@
-# ASP00 Malicious Tools
+# ASP00 | Malicious Tools
 
 Use **Malicious Tools** in the public `Initialize-AS2GoLab` setup menu to prepare a local folder for the external tools used by AS2Go scenarios. The menu calls the internal `Initialize-AS2GoTools` function; users start the workflow through the public menu.
 

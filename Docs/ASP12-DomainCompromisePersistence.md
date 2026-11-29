@@ -1,4 +1,4 @@
-# ASP12 | Domain Compromise & Persistence
+# Domain Compromise & Persistence [ASP12] | Invoke-ASPhase12DomainCompromisePersistence
 
 ![ASP12 Domain Compromise and Persistence phase](../Assets/Images/ASP12.png)
 
@@ -6,7 +6,7 @@ ASP12 is the entry point for the final phase of the AS2Go demonstration. It pres
 
 Complete the shared preparation in [ASP00 Installation and Setup](ASP00-Setup.md) first. Run ASP12 only in the authorized lab and in a Windows session with the privileges required by the selected action. Requirements differ between actions.
 
-## **Menu option**
+## Menu option
 
 Start `Start-AS2GoDemo` and select **Domain Compromise & Persistence**. You can also start ASP12 directly with `Invoke-ASPhase12DomainCompromisePersistence` (aliases: `ASP12`, `Compromise`).
 

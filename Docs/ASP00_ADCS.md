@@ -1,8 +1,8 @@
-# ASP00 AD CS
+# ASP00 | AD CS
 
 Use **ADCS** in the public `Initialize-AS2GoLab` setup menu to review or prepare Active Directory Certificate Services for an authorized AS2Go lab. The menu calls the internal `Invoke-ADCSSetup` workflow; users start this setup through the public menu.
 
-The workflow can install a forest-root Enterprise Root CA and Web Enrollment, or create and publish a new AS2Go ESC1 and ESC4 certificate-template pair. These options make significant changes to AD CS and Active Directory. Use them only in an isolated lab with explicit authorization.
+The workflow can install a forest-root Enterprise Root CA and Web Enrollment, or create and publish a new AS2Go ESC1 and ESC4 certificate-template pair. Installing a CA changes the lab infrastructure. The template workflow creates and publishes new AS2Go templates; it does not modify existing templates. Use these options only in an isolated lab with explicit authorization.
 
 ## Workflow overview
 

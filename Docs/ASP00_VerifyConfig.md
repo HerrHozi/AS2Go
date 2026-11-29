@@ -1,4 +1,4 @@
-# ASP00 Verify Config
+# ASP00 | Verify Config
 
 Use **Verify Config** in the public `Initialize-AS2GoLab` setup menu to review the current AS2Go lab configuration. The menu calls the internal `Invoke-VerifyConfiguration` function; users start the review through the public setup menu.
 

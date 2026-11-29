@@ -10,8 +10,8 @@
 
 ```Text
 Author:          Holger Zimmermann | as2go@mrhozi.com
-Current Version: 2026.11.28.919
-Last Update:     2026-11-28
+Current Version: 2026.11.29.702
+Last Update:     2026-11-29
 ```
 
 AS2Go (**Attack Scenario to Go**) is a PowerShell-based Active Directory attack simulation and training framework designed for demos, workshops, security awareness sessions, and purple team exercises.
@@ -38,6 +38,7 @@ It is designed for:
 
 - [What's New](Docs/WhatsNew.md)
 - [ASP00 Installation and Setup](Docs/ASP00-Setup.md)
+- [ASP00 Start the AS2Go Demo](Docs/ASP00-Start-AS2GoDemo.md)
 
 ## Important Notice
 

@@ -1,4 +1,4 @@
-# ASP00 Secure Access Workstation
+# ASP00 | Secure Access Workstation
 
 Use **SAW** in the public `Initialize-AS2GoLab` setup menu to configure the Admin PC used by AS2Go's remote Pass-the-Ticket (PtT) workflow. The menu calls the internal `Set-SecureAccessWorkstation` function; users start this setup through the public menu.
 

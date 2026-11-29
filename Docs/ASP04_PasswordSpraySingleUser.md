@@ -1,4 +1,4 @@
-# Find-ADForestUser Guide | Targeted Password Search and Named-Account Spray
+# ASP04 | Targeted Password Search and Named-Account Spray
 
 *Kill-chain companion to Phase 04 — find AD accounts by a sign-in-name substring across the entire forest, optionally with a targeted password test per found account. Where the password-spray demo is broad (one password × every account), this is the narrow counterpart: one name fragment × every domain, then optional credential checks on the shortlist.*
 
@@ -18,7 +18,7 @@
 | 3 | Optional credential check | For every **enabled** match: `Test-ADLogon` with the supplied password against the domain's DC; disabled matches are counted and skipped |
 | 4 | Enrich and report | Every match carries its DN, UPN, and **transitive group membership with RIDs** (`member:1.2.840.113556.1.4.1941:=` LDAP_IN_CHAIN) — sorted by RID; matches with accepted passwords are highlighted at the end |
 
-Typical uses: reconnaissance of similarly-named accounts (`-User 'as2go'` finds `As2go`, `AS2Go.h`, `h.as2go`, …) plus the targeted "**did any of these use my test password?**" question — the directed single-user counterpart to the forest-wide [ASP04 Password Spray](ASP04_Password-Spray.md).
+Typical uses: reconnaissance of similarly-named accounts (`-User 'as2go'` finds `As2go`, `AS2Go.h`, `h.as2go`, …) plus the targeted "**did any of these use my test password?**" question — the directed single-user counterpart to the forest-wide [ASP04 Password Spray](ASP04-Password-Spray.md).
 
 ---
 
@@ -101,7 +101,7 @@ Get-WinEvent -FilterHashtable @{ LogName = 'Security'; Id = 4768, 4771 } `
 
 ## 7. Related
 
-- The broad counterpart (one password × forest): [ASP04 Password Spray guide](ASP04_Password-Spray.md)
+- The broad counterpart (one password × forest): [ASP04 Password Spray guide](ASP04-Password-Spray.md)
 - The targeted logon check used per account: [Test-ADLogon.ps1](../Private/Shared/Test-ADLogon.ps1)
 - Preferred-DC resolution used per domain: [Set-BestDomainController.ps1](../Private/Shared/Set-BestDomainController.ps1)
 - MITRE ATT&CK: Account Discovery — Domain Account [T1087.002](https://attack.mitre.org/techniques/T1087/002/), Password Guessing [T1110.001](https://attack.mitre.org/techniques/T1110/001/)

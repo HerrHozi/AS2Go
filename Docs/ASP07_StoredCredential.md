@@ -1,4 +1,4 @@
-# ASP07 Stored Credential Attack Guide | Invoke-StoredCredentialAttack
+# ASP07 | Stored Credential Attack
 
 *Kill-chain Phase 07 — reuse previously persisted credential material from the AS2Go configuration: re-forge and validate a Golden Ticket from the saved KRBTGT ticket file, or rerun Pass-the-Hash with the saved NTLM hash. The workflow demonstrates how an attacker's saved state turns a one-time compromise into a repeatable one.*
 
